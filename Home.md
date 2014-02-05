@@ -2,7 +2,7 @@ Welcome to the Goods Catalog wiki!
 
 ## Changelog
 
-### v0.3
+### v0.3-beta
 * Added Plugin Settings page
  * Change products per page
 * Show categories images if plugin Taxonomy Images not installed
