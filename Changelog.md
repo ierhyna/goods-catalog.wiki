@@ -1,3 +1,8 @@
+### v0.3
+* Added Plugin Settings page
+ * Change products per page
+* Show categories images if plugin Taxonomy Images not installed
+
 ### v0.2-beta.1
 Small update:
 * removed displaying of PHP errors
