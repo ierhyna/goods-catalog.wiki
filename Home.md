@@ -1,6 +1,12 @@
 Welcome to the Goods Catalog wiki!
 
 ## Changelog
+### v0.3-beta.2
+Small bug fix:
+* Fixed missed menu in category page
+
+### v0.3-beta.1
+Fixed pagination
 
 ### v0.3-beta
 * Added Plugin Settings page
