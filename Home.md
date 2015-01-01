@@ -62,6 +62,16 @@ SKU class (the same as in the single product page)
 
 Short description class (the same as in the single product page)
 
+#### Page Elements
+
+**.goods-catalog .breadcrumbs**
+
+Breadcrumbs
+
+**.goods-pagination**
+
+Pagination
+
 ### Single Product Page Classes
 
 **.goods-single-thumb-container**
