@@ -1,3 +1,5 @@
+If you want to style the catalog, please make changes in your theme's style.css file.
+
 ## Styling the catalog
 
 ### Home and Category Pages Classes
