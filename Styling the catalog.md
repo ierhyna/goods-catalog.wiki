@@ -1,10 +1,8 @@
 If you want to style the catalog, please make changes in your theme's style.css file.
 
-## Styling the catalog
+## Home and Category Pages Classes
 
-### Home and Category Pages Classes
-
-#### Layot
+### Layot
 
 **.goods-catalog-container**
 
@@ -30,7 +28,7 @@ Container where all the categories in the grid of catalog are located.
 
 The grid cell for product or category.
 
-#### Items
+### Items
 
 **.goods-category-list-title**
 
@@ -64,7 +62,7 @@ SKU class (the same as in the single product page)
 
 Short description class (the same as in the single product page)
 
-#### Page Elements
+### Page Elements
 
 **.goods-catalog .breadcrumbs**
 
@@ -74,7 +72,7 @@ Breadcrumbs
 
 Pagination
 
-### Single Product Page Classes
+## Single Product Page Classes
 
 **.goods-single-thumb-container**
 
