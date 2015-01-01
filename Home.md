@@ -14,7 +14,7 @@ The sidebar class
 
 The catalog class
 
-**.catalog-inner **
+**.catalog-inner**
 
 Helper-class for the catalog
 
