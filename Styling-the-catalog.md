@@ -11,7 +11,7 @@ The container where the catalog and the sidebar are located.
 The following properties are changeable via Console in plugin settings page:
 
 * `width` (in %)
-* you can add `margin: 0 auto`
+* you can add `margin: 0 auto` to center the container
 
 **.goods-sidebar**
 
