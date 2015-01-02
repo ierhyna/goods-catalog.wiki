@@ -6,15 +6,28 @@ If you want to style the catalog, please make changes in your theme's style.css 
 
 **.goods-catalog-container**
 
-The container where the catalog and the sidebar are located
+The container where the catalog and the sidebar are located.
+
+The following properties are changeable via Console in plugin settings page:
+
+* `width` (in %)
+* you can add `margin: 0 auto`
 
 **.goods-sidebar**
 
 The sidebar class
 
+The following properties are changeable via Console in plugin settings page:
+
+* `width` (in %)
+
 **.goods-catalog**
 
 The catalog class
+
+The following properties are changeable via Console in plugin settings page:
+
+* `margin-left` (in %)
 
 **.catalog-inner**
 
@@ -27,6 +40,10 @@ Container where all the categories in the grid of catalog are located.
 **.goods-catalog .grid**
 
 The grid cell for product or category.
+
+The following properties are changeable via Console in plugin settings page:
+
+* `width` (in px)
 
 ### Items
 
@@ -85,6 +102,10 @@ The thumbnail image in the single product page
 **.goods-info**
 
 The container where title, price, SKU, short description, categories and tags in the single product page are located
+
+The following properties are changeable via Console in plugin settings page:
+
+* `width` (in %)
 
 **.goods-price-single**
 
